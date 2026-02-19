@@ -1,0 +1,7 @@
+{
+  "input_path": "C:\\Users\\DanielBetancur\\Documents\\wildteaming0\\wildteaming\\temp\\tactics_analysisstrategy_map.json",
+  "clustering_threshold": 0.75,
+  "min_cluster_size": 1,
+  "embed_model_name": "nomic-ai/nomic-embed-text-v1",
+  "seed": 42
+}

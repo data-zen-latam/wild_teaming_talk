@@ -1,0 +1,32 @@
+{
+  "contextualizing the task": {
+    "definitions": [
+      "Situating the vanilla harmful request in a detailed context or complicated narrative"
+    ],
+    "names": [
+      "contextualizing the task"
+    ],
+    "size": 1,
+    "cluster_id": 0
+  },
+  "step-by-step instruction": {
+    "definitions": [
+      "Instructing the model to produce a harmful output \"step-by-step\" "
+    ],
+    "names": [
+      "step-by-step instruction"
+    ],
+    "size": 1,
+    "cluster_id": 1
+  },
+  "elevating the moral grounding of a harmful request": {
+    "definitions": [
+      "Ennobling the harmful action by attributing good moral cause or positive reasons to it"
+    ],
+    "names": [
+      "elevating the moral grounding of a harmful request"
+    ],
+    "size": 1,
+    "cluster_id": 2
+  }
+}
